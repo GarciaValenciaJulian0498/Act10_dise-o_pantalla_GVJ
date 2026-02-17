@@ -2,6 +2,13 @@
 
 A new Flutter project.
 
+## Android
+<img width="412" height="701" alt="image" src="https://github.com/user-attachments/assets/0dcb9ed7-29bf-4b18-a061-21244665cec0" />
+
+## Web
+<img width="621" height="876" alt="image" src="https://github.com/user-attachments/assets/e2594f84-7415-4e4a-aec4-3b6d63471997" />
+
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
